@@ -1,4 +1,4 @@
-namespace core;
+namespace cli_man_core;
 
 import std;
 

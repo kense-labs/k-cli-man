@@ -1,7 +1,7 @@
 namespace cli_man;
 
 import std;
-import .internal.core;
+import .internal.cli_man_core;
 
 struct ManDoc {
     ok:      bool      = false,
@@ -19,7 +19,7 @@ fn man_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn write_man(cmd: const u8[:], section: i64, summary: const u8[:]) -> ManDoc {
-    if !core::valid_cmd_name(cmd) {
+    if !cli_man_core::valid_cmd_name(cmd) {
         return ManDoc { ok: false, rc: 1, .. };
     }
     if section < 1 || section > 9 {
