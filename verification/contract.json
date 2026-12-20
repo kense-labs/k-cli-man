@@ -1,0 +1,8 @@
+{
+  "scope": "UNIX roff 手册页生成器，校验命令名、手册章节号（1..9）与摘要，输出包含 .TH / .SH NAME / .SH SYNOPSIS 的规范文档。",
+  "domain": "章节号 0..10、命令名合法性与摘要非空组合共 36 组生成验证。",
+  "mutant": [
+    "    if section < 1 || section > 9 {",
+    "    if section < 0 || section > 9 {"
+  ]
+}
