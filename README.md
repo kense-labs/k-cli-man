@@ -1,6 +1,6 @@
 # k-cli-man
 
-K0817 · 手册页生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0817 · 手册页生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 UNIX roff 手册页生成器，校验命令名、手册章节号（1..9）与摘要，输出包含 .TH / .SH NAME / .SH SYNOPSIS 的规范文档。
 
@@ -11,7 +11,7 @@ UNIX roff 手册页生成器，校验命令名、手册章节号（1..9）与摘
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import cli_man;`：
 
 ```sh
-k add kense-labs/k-cli-man --version "^0.1.0"
+k add kense-labs/k-cli-man --version "^0.1.1"
 k lock
 k audit
 ```
