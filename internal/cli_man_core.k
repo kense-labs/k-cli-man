@@ -2,7 +2,7 @@ namespace cli_man_core;
 
 import std;
 
-fn valid_cmd_name(name: const u8[:]) -> bool {
+inline fn valid_cmd_name(name: const u8[:]) -> bool {
     if name.len == 0 || name.len > 32 { return false; }
     for i in 0..name.len {
         let b = name[i];

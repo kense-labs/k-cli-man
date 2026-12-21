@@ -10,7 +10,7 @@ struct ManDoc {
     content: u8[..255] = "",
 }
 
-fn man_diagnostic(rc: i64) -> const u8[:] {
+inline fn man_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_command_name"; }
     if rc == 2 { return "invalid_man_section"; }
@@ -18,7 +18,7 @@ fn man_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn write_man(cmd: const u8[:], section: i64, summary: const u8[:]) -> ManDoc {
+inline fn write_man(cmd: const u8[:], section: i64, summary: const u8[:]) -> ManDoc {
     if !cli_man_core::valid_cmd_name(cmd) {
         return ManDoc { ok: false, rc: 1, .. };
     }
